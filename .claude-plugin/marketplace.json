@@ -1,0 +1,11 @@
+{
+  "name": "kodiak",
+  "owner": { "name": "francisco" },
+  "plugins": [
+    {
+      "name": "kodiak",
+      "source": "./",
+      "description": "Personal skills."
+    }
+  ]
+}
