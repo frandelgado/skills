@@ -1,5 +1,9 @@
 # skills
 
+<p align="center">
+  <img src="assets/kodiak-bear.jpg" alt="A Kodiak bear sitting in a meadow, waving" width="360">
+</p>
+
 Personal [Claude Code](https://claude.com/claude-code) skills, packaged as the `kodiak` plugin.
 
 ## Install
